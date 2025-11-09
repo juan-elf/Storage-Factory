@@ -121,11 +121,11 @@
 	},
 	"sources": {
 		"SimpleStorage.sol": {
-			"keccak256": "0x43f328ddfe96e0590b069975a6b176c750f62e52de05f6337bd780b3a5efba91",
+			"keccak256": "0xd69c8a2fb1d312b99aaf03c6449ed06edc3e9506a8ea10563d5c3bf30607884d",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://70ea7dfa4a29a0b0d8acf37f423d6e32f81f4ff211cc5e1d0a75d6c7c87126c3",
-				"dweb:/ipfs/QmbwLtT9PN1mWPU2P8irgXyRzb2HxootRfVYRBpj5odN6v"
+				"bzz-raw://3cca47400c92a13b65812f42819ecb238807038d21da934564aa9642f4aaf871",
+				"dweb:/ipfs/QmSX3ZL51mSnB8ebNfn1hVd8FChiQs1GdkSdr5hZAXvJVQ"
 			]
 		}
 	},

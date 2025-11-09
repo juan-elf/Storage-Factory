@@ -16,7 +16,7 @@ contract SimpleStorage{
     //Person public juan = Person({favoriteNumber: 27, name: "juan"});
     
     
-    function store(uint256 _favoriteNumber) public {
+    function store(uint256 _favoriteNumber) public virtual {
         favoriteNumber = _favoriteNumber;
 
     }
